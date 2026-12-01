@@ -1,0 +1,426 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mayibongwe | Digital Professional Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #243247;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #10243e;
+      color: white;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    header h2 {
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #e8bd68;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #10243e, #244e73);
+      color: white;
+      padding: 100px 8%;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 54px);
+      margin: 15px 0;
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: #dce6f1;
+      font-size: 18px;
+    }
+
+    .tag {
+      color: #f1c978;
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 13px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 23px;
+      background: #e6b85c;
+      color: #10243e;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    section h2 {
+      color: #10243e;
+      font-size: 29px;
+      margin-bottom: 12px;
+    }
+
+    .intro {
+      max-width: 800px;
+      color: #59677a;
+      margin-bottom: 30px;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 22px;
+      margin-top: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 9px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 4px 15px rgba(20, 40, 70, 0.05);
+    }
+
+    .card h3 {
+      color: #193d60;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #59677a;
+      font-size: 15px;
+    }
+
+    .card ul {
+      padding-left: 20px;
+      color: #59677a;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .skills span {
+      background: #e6edf6;
+      color: #193d60;
+      padding: 9px 16px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    .highlight {
+      background: #eaf0f7;
+    }
+
+    .development {
+      border-left: 4px solid #d5a64d;
+    }
+
+    footer {
+      background: #10243e;
+      color: white;
+      text-align: center;
+      padding: 30px 8%;
+    }
+
+    footer p {
+      color: #dce6f1;
+      font-size: 14px;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero {
+        padding: 65px 7%;
+      }
+
+      section {
+        padding: 48px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>MY PORTFOLIO</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="tag">DIGITAL PROFESSIONAL PORTFOLIO</div>
+  <h1>Mayibongwe</h1>
+  <h3>MBA Student | Finance</h3>
+  <p>
+    Exploring the world of finance through academic research,
+    financial analysis, business projects and continuous
+    professional development.
+  </p>
+  <a href="#about" class="btn">Explore My Portfolio</a>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p class="intro">
+    I am an MBA student specialising in Finance, with an
+    interest in financial analysis, corporate finance,
+    investment management and business decision-making.
+
+    Through my academic projects, I am developing analytical,
+    research and problem-solving abilities. I aim to connect
+    financial concepts with practical business situations
+    and continuously strengthen my professional capabilities.
+  </p>
+
+  <div class="card">
+    <h3>My Career Aspiration</h3>
+    <p>
+      My aspiration is to build a career in the finance
+      domain, where I can apply financial knowledge,
+      analytical thinking and data interpretation to
+      support informed business and investment decisions.
+      I aim to develop expertise in financial analysis,
+      financial modelling and strategic decision-making
+      while contributing to organisational growth.
+    </p>
+  </div>
+</section>
+
+<section id="projects" class="highlight">
+  <h2>Academic & Technical Projects</h2>
+  <p class="intro">
+    A selection of academic projects demonstrating my
+    understanding of finance, research and business analysis.
+  </p>
+
+  <div class="card-container">
+
+    <div class="card">
+      <h3>Macroeconomic Determinants of the Nifty 50</h3>
+      <p>
+        A research project examining the relationship between
+        selected macroeconomic variables and the performance
+        of India's Nifty 50 index over the period 2016–2026.
+      </p>
+      <ul>
+        <li>Monthly financial data analysis</li>
+        <li>Pearson correlation</li>
+        <li>Bivariate regression analysis</li>
+        <li>Microsoft Excel</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Cost of Capital Analysis – Company X</h3>
+      <p>
+        An academic financial analysis examining the cost
+        of equity, cost of debt and Weighted Average Cost
+        of Capital (WACC) over multiple financial years.
+      </p>
+      <ul>
+        <li>Capital Asset Pricing Model (CAPM)</li>
+        <li>Cost of debt calculation</li>
+        <li>WACC analysis</li>
+        <li>Financial interpretation</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Business Operations Analysis</h3>
+      <p>
+        An industry-based academic study of sports goods
+        manufacturing operations, covering production
+        processes, capacity, quality inspection and
+        operational efficiency.
+      </p>
+      <ul>
+        <li>Production process analysis</li>
+        <li>Capacity and utilisation</li>
+        <li>Forecasting</li>
+        <li>Operational bottlenecks</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills & Competencies</h2>
+  <p class="intro">
+    Skills developed through academic learning,
+    project work and professional development.
+  </p>
+
+  <h3>Finance & Analytical Skills</h3>
+  <div class="skills">
+    <span>Financial Analysis</span>
+    <span>WACC</span>
+    <span>CAPM</span>
+    <span>Ratio Analysis</span>
+    <span>Research Methods</span>
+    <span>Correlation Analysis</span>
+    <span>Regression Analysis</span>
+  </div>
+
+  <h3 style="margin-top:30px">Technical & Professional Skills</h3>
+  <div class="skills">
+    <span>Microsoft Excel</span>
+    <span>Data Interpretation</span>
+    <span>Report Writing</span>
+    <span>Problem Solving</span>
+    <span>Communication</span>
+    <span>Teamwork</span>
+  </div>
+</section>
+
+<section id="certifications" class="highlight">
+  <h2>Certifications & Skill Development</h2>
+  <p class="intro">
+    This section will showcase verified certifications
+    and professional learning achievements.
+  </p>
+
+  <div class="card-container">
+    <div class="card">
+      <h3>LinkedIn Learning</h3>
+      <p>
+        Professional courses relevant to Finance,
+        financial analysis and business skills.
+        Completed courses and certificates will
+        be added here.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Additional Professional Learning</h3>
+      <p>
+        Additional training in Excel, financial
+        modelling, data analytics and other relevant
+        areas will be documented as completed.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Industry Exposure & Activities</h2>
+
+  <div class="card-container">
+    <div class="card">
+      <h3>Stallion Sports – Jalandhar</h3>
+      <p>
+        Participated in an academic company visit to
+        understand sports goods manufacturing and
+        business operations.
+      </p>
+      <ul>
+        <li>Production process observation</li>
+        <li>Manufacturing layout and capacity</li>
+        <li>Quality inspection practices</li>
+        <li>Identification of production bottlenecks</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="highlight">
+  <h2>Research, Leadership & Development</h2>
+  <p class="intro">
+    This section will document research initiatives,
+    leadership responsibilities, volunteering,
+    competitions and other activities as applicable.
+  </p>
+
+  <div class="card development">
+    <h3>My Development Goals</h3>
+    <ul>
+      <li>Strengthen financial modelling capabilities.</li>
+      <li>Develop advanced Excel and data analytics skills.</li>
+      <li>Gain practical finance industry exposure.</li>
+      <li>Build a stronger professional network.</li>
+      <li>Participate in relevant competitions and activities.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Professional Profiles & Contact</h2>
+  <p class="intro">
+    I am continuously working towards strengthening
+    my academic knowledge and professional capabilities.
+    Connect with me through my professional profiles.
+  </p>
+
+  <div class="card">
+    <h3>GitHub</h3>
+    <p>
+      Explore my academic projects and digital portfolio
+      through my GitHub profile.
+    </p>
+    <a href="https://github.com/maishae21-cmd"
+       target="_blank">Visit My GitHub Profile</a>
+  </div>
+</section>
+
+<footer>
+  <h3>Mayibongwe | MBA Finance</h3>
+  <p>Digital Professional Portfolio | 2026</p>
+  <p>Learning. Analysing. Growing.</p>
+</footer>
+
+</body>
+</html>
