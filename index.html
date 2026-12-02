@@ -2,425 +2,1531 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mayibongwe | Digital Professional Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mayibongwe Ncube - MBA student, aspiring financial analyst, accounting and finance enthusiast. Explore projects, research, skills and professional experience.">
+<meta name="theme-color" content="#101c30">
+<title>Mayibongwe Ncube | Finance & Analytics Portfolio</title>
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #f5f7fb;
-      color: #243247;
-      line-height: 1.7;
-    }
+<style>
+:root {
+  --navy: #101c30;
+  --navy2: #192941;
+  --gold: #c6a56b;
+  --cream: #f7f6f2;
+  --white: #ffffff;
+  --text: #293447;
+  --muted: #748092;
+  --line: #e7e7e2;
+}
 
-    header {
-      background: #10243e;
-      color: white;
-      padding: 20px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
 
-    header h2 {
-      letter-spacing: 1px;
-    }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.7;
+}
 
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-    }
+a {
+  text-decoration: none;
+  color: inherit;
+}
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      font-size: 14px;
-    }
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
 
-    nav a:hover {
-      color: #e8bd68;
-    }
+section {
+  padding: 95px 0;
+  scroll-margin-top: 75px;
+}
 
-    .hero {
-      background: linear-gradient(120deg, #10243e, #244e73);
-      color: white;
-      padding: 100px 8%;
-    }
+.section-label {
+  color: #a17e44;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
 
-    .hero h1 {
-      font-size: clamp(34px, 6vw, 54px);
-      margin: 15px 0;
-    }
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 4vw, 43px);
+  color: var(--navy);
+  line-height: 1.2;
+  margin-bottom: 17px;
+}
 
-    .hero p {
-      max-width: 650px;
-      color: #dce6f1;
-      font-size: 18px;
-    }
+.section-intro {
+  color: var(--muted);
+  max-width: 650px;
+  margin-bottom: 42px;
+}
 
-    .tag {
-      color: #f1c978;
-      font-weight: bold;
-      letter-spacing: 2px;
-      font-size: 13px;
-    }
+/* NAVIGATION */
 
-    .btn {
-      display: inline-block;
-      margin-top: 25px;
-      padding: 12px 23px;
-      background: #e6b85c;
-      color: #10243e;
-      border-radius: 5px;
-      text-decoration: none;
-      font-weight: bold;
-    }
+header {
+  background: rgba(16,28,48,0.97);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
 
-    section {
-      padding: 65px 8%;
-    }
+nav {
+  height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 
-    section h2 {
-      color: #10243e;
-      font-size: 29px;
-      margin-bottom: 12px;
-    }
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  color: white;
+  font-weight: 700;
+}
 
-    .intro {
-      max-width: 800px;
-      color: #59677a;
-      margin-bottom: 30px;
-    }
+.logo span {
+  color: var(--gold);
+}
 
-    .card-container {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 22px;
-      margin-top: 25px;
-    }
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+}
 
-    .card {
-      background: white;
-      padding: 25px;
-      border-radius: 9px;
-      border: 1px solid #e2e8f0;
-      box-shadow: 0 4px 15px rgba(20, 40, 70, 0.05);
-    }
+.nav-links a {
+  font-size: 12px;
+  color: #d4dae3;
+  transition: .3s;
+}
 
-    .card h3 {
-      color: #193d60;
-      margin-bottom: 12px;
-    }
+.nav-links a:hover {
+  color: var(--gold);
+}
 
-    .card p {
-      color: #59677a;
-      font-size: 15px;
-    }
+.nav-contact {
+  border: 1px solid var(--gold);
+  padding: 9px 16px;
+  border-radius: 4px;
+}
 
-    .card ul {
-      padding-left: 20px;
-      color: #59677a;
-      font-size: 14px;
-      margin-top: 10px;
-    }
+.menu-toggle {
+  display: none;
+  color: white;
+  background: none;
+  border: none;
+  font-size: 27px;
+  cursor: pointer;
+}
 
-    .skills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 22px;
-    }
+/* HERO */
 
-    .skills span {
-      background: #e6edf6;
-      color: #193d60;
-      padding: 9px 16px;
-      border-radius: 20px;
-      font-size: 14px;
-    }
+.hero {
+  min-height: 720px;
+  background: var(--navy);
+  color: white;
+  display: flex;
+  align-items: center;
+  padding-top: 110px;
+  overflow: hidden;
+  position: relative;
+}
 
-    .highlight {
-      background: #eaf0f7;
-    }
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border: 1px solid rgba(198,165,107,.16);
+  border-radius: 50%;
+  right: -140px;
+  top: 100px;
+  box-shadow: 0 0 0 65px rgba(198,165,107,.025),
+              0 0 0 130px rgba(198,165,107,.02);
+}
 
-    .development {
-      border-left: 4px solid #d5a64d;
-    }
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  align-items: center;
+  gap: 65px;
+  position: relative;
+  z-index: 1;
+}
 
-    footer {
-      background: #10243e;
-      color: white;
-      text-align: center;
-      padding: 30px 8%;
-    }
+.hero-tag {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
 
-    footer p {
-      color: #dce6f1;
-      font-size: 14px;
-    }
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(43px, 6vw, 69px);
+  line-height: 1.13;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
 
-    @media(max-width: 600px) {
-      header {
-        flex-direction: column;
-        align-items: flex-start;
-      }
+.hero h1 span {
+  color: var(--gold);
+}
 
-      .hero {
-        padding: 65px 7%;
-      }
+.hero-description {
+  color: #c4cdd9;
+  max-width: 560px;
+  font-size: 15px;
+  margin-bottom: 32px;
+}
 
-      section {
-        padding: 48px 7%;
-      }
-    }
-  </style>
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 23px;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 3px;
+  transition: .3s;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn-gold:hover {
+  background: #dfc28f;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border: 1px solid #7c8797;
+  color: white;
+}
+
+.btn-outline:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.hero-photo {
+  position: relative;
+  max-width: 310px;
+  margin: auto;
+}
+
+.hero-photo::before {
+  content: "";
+  position: absolute;
+  inset: 17px -17px -17px 17px;
+  border: 1px solid var(--gold);
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 405px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  position: relative;
+  background: #e9e9e5;
+}
+
+.hero-caption {
+  color: #aeb8c5;
+  text-align: center;
+  margin-top: 25px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+/* QUICK FACTS */
+
+.quick-facts {
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  padding: 27px 0;
+  text-align: center;
+}
+
+.fact {
+  border-right: 1px solid var(--line);
+}
+
+.fact:last-child {
+  border: none;
+}
+
+.fact strong {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  color: var(--navy);
+}
+
+.fact span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+}
+
+.about-copy p {
+  color: #647083;
+  font-size: 14px;
+  margin-bottom: 17px;
+}
+
+.about-highlight {
+  background: var(--navy);
+  color: white;
+  padding: 35px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-highlight h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  margin-bottom: 17px;
+  color: var(--gold);
+}
+
+.about-highlight p {
+  color: #d1d8e2;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.principles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 15px;
+}
+
+.principles span {
+  border: 1px solid rgba(255,255,255,.2);
+  padding: 7px 11px;
+  color: #e2d4b8;
+  font-size: 11px;
+  border-radius: 3px;
+}
+
+/* PROJECTS */
+
+.projects {
+  background: white;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 23px;
+}
+
+.project-card {
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 28px;
+  transition: .3s;
+  background: white;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  box-shadow: 0 12px 30px rgba(16,28,48,.07);
+}
+
+.project-number {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+}
+
+.project-type {
+  color: #a17e44;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 12px 0 8px;
+}
+
+.project-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--navy);
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.project-card p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.project-card ul {
+  padding-left: 18px;
+  color: #596779;
+  font-size: 12px;
+}
+
+.project-card li {
+  margin-bottom: 7px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 20px;
+}
+
+.tags span {
+  font-size: 10px;
+  padding: 6px 10px;
+  background: #f1f0eb;
+  color: #566174;
+  border-radius: 3px;
+}
+
+/* INTERNSHIP */
+
+.internship {
+  background: var(--navy);
+  color: white;
+}
+
+.internship .section-title {
+  color: white;
+}
+
+.internship .section-intro {
+  color: #b6c0ce;
+}
+
+.experience-box {
+  border-left: 2px solid var(--gold);
+  padding: 5px 0 5px 30px;
+}
+
+.experience-date {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.experience-box h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  margin: 10px 0 5px;
+}
+
+.experience-company {
+  color: #c0cad6;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.experience-box p,
+.experience-box li {
+  color: #bdc7d4;
+  font-size: 13px;
+}
+
+.experience-box ul {
+  padding-left: 20px;
+  margin-top: 15px;
+}
+
+.experience-box li {
+  margin-bottom: 10px;
+}
+
+/* PUBLICATIONS */
+
+.publications {
+  background: white;
+}
+
+.publication-card {
+  border: 1px solid var(--line);
+  padding: 28px;
+  margin-bottom: 18px;
+  display: flex;
+  gap: 22px;
+  border-radius: 5px;
+}
+
+.pub-icon {
+  min-width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: var(--navy);
+  color: var(--gold);
+  font-size: 21px;
+  border-radius: 4px;
+}
+
+.publication-card h3 {
+  color: var(--navy);
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.publication-card p {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.pub-link {
+  color: #98733e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* CERTIFICATIONS */
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+}
+
+.cert-card {
+  background: white;
+  padding: 23px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  min-height: 150px;
+}
+
+.cert-card .cert-symbol {
+  font-size: 20px;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.cert-card h3 {
+  font-size: 14px;
+  color: var(--navy);
+  margin-bottom: 7px;
+}
+
+.cert-card p {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* SKILLS */
+
+.skills {
+  background: white;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+
+.skill-box {
+  border: 1px solid var(--line);
+  padding: 26px;
+  border-radius: 4px;
+}
+
+.skill-box h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--navy);
+  font-size: 20px;
+  margin-bottom: 17px;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.skill-list span {
+  padding: 8px 11px;
+  background: #f1f0eb;
+  color: #566174;
+  font-size: 11px;
+  border-radius: 3px;
+}
+
+/* LEADERSHIP */
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+
+.leadership-card {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 26px;
+}
+
+.leadership-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--navy);
+  margin-bottom: 9px;
+  font-size: 20px;
+}
+
+.leadership-card p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* EDUCATION */
+
+.education {
+  background: var(--navy);
+  color: white;
+}
+
+.education .section-title {
+  color: white;
+}
+
+.education .section-intro {
+  color: #bac4d1;
+}
+
+.edu-item {
+  border-left: 2px solid var(--gold);
+  padding: 0 0 30px 25px;
+  position: relative;
+}
+
+.edu-item::before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.edu-item h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+}
+
+.edu-item p {
+  font-size: 13px;
+  color: #c0cad6;
+}
+
+.edu-year {
+  color: var(--gold) !important;
+  font-size: 11px !important;
+  margin: 5px 0;
+}
+
+/* CONTACT */
+
+.contact {
+  text-align: center;
+}
+
+.contact .section-intro {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.contact-links a {
+  background: var(--navy);
+  color: white;
+  padding: 13px 22px;
+  font-size: 12px;
+  border-radius: 3px;
+  transition: .3s;
+}
+
+.contact-links a:hover {
+  background: #263d5c;
+  color: var(--gold);
+}
+
+footer {
+  background: #0a1423;
+  color: #b9c2ce;
+  padding: 28px 0;
+  text-align: center;
+  font-size: 11px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background: var(--navy2);
+    flex-direction: column;
+    padding: 25px;
+    gap: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 50px;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-photo {
+    max-width: 250px;
+  }
+
+  .hero-photo img {
+    height: 320px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .cert-grid,
+  .skills-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width:560px) {
+  section {
+    padding: 70px 0;
+  }
+
+  .facts-grid {
+    grid-template-columns: repeat(2,1fr);
+    gap: 22px 0;
+  }
+
+  .fact:nth-child(2) {
+    border: none;
+  }
+
+  .project-grid,
+  .leadership-grid,
+  .cert-grid,
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-bottom: 75px;
+  }
+
+  .publication-card {
+    padding: 20px;
+    gap: 13px;
+  }
+
+  .publication-card h3 {
+    font-size: 16px;
+  }
+}
+</style>
 </head>
 
 <body>
 
 <header>
-  <h2>MY PORTFOLIO</h2>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#experience">Experience</a>
-    <a href="#contact">Contact</a>
+  <nav class="container">
+    <a href="#home" class="logo">MN<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publications">Research</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact" class="nav-contact">Contact</a></li>
+    </ul>
   </nav>
 </header>
 
-<div class="hero">
-  <div class="tag">DIGITAL PROFESSIONAL PORTFOLIO</div>
-  <h1>Mayibongwe</h1>
-  <h3>MBA Student | Finance</h3>
-  <p>
-    Exploring the world of finance through academic research,
-    financial analysis, business projects and continuous
-    professional development.
-  </p>
-  <a href="#about" class="btn">Explore My Portfolio</a>
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div class="reveal">
+      <p class="hero-tag">WELCOME TO MY PROFESSIONAL PORTFOLIO</p>
+
+      <h1>
+        Numbers tell stories.<br>
+        I enjoy discovering<br>
+        <span>what they reveal.</span>
+      </h1>
+
+      <p class="hero-description">
+        I am Mayibongwe Ncube, an MBA student with a strong interest
+        in accounting, financial analysis and analytical problem-solving.
+        I enjoy complex challenges, meaningful ideas and turning
+        information into insights.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-gold">EXPLORE MY WORK ↗</a>
+        <a href="#contact" class="btn btn-outline">LET'S CONNECT</a>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="hero-photo">
+        <img src="assets/profile.png"
+             alt="Portrait of Mayibongwe Ncube"
+             onerror="this.style.background='#e8e8e5'; this.alt='Add profile.png to the assets folder';">
+      </div>
+      <p class="hero-caption">MAYIBONGWE NCUBE · FINANCE & ANALYTICS</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- QUICK FACTS -->
+
+<div class="quick-facts">
+  <div class="container facts-grid">
+    <div class="fact">
+      <strong>9.14</strong>
+      <span>B.Com CGPA</span>
+    </div>
+    <div class="fact">
+      <strong>₹5,550</strong>
+      <span>Project Revenue Generated</span>
+    </div>
+    <div class="fact">
+      <strong>2</strong>
+      <span>Research Publications</span>
+    </div>
+    <div class="fact">
+      <strong>2026–28</strong>
+      <span>MBA Journey</span>
+    </div>
+  </div>
 </div>
 
+<!-- ABOUT -->
+
 <section id="about">
-  <h2>About Me</h2>
-  <p class="intro">
-    I am an MBA student specialising in Finance, with an
-    interest in financial analysis, corporate finance,
-    investment management and business decision-making.
+  <div class="container">
+    <p class="section-label">A LITTLE ABOUT MY APPROACH</p>
+    <h2 class="section-title">More than numbers.<br>A way of thinking.</h2>
 
-    Through my academic projects, I am developing analytical,
-    research and problem-solving abilities. I aim to connect
-    financial concepts with practical business situations
-    and continuously strengthen my professional capabilities.
-  </p>
+    <div class="about-grid reveal">
 
-  <div class="card">
-    <h3>My Career Aspiration</h3>
-    <p>
-      My aspiration is to build a career in the finance
-      domain, where I can apply financial knowledge,
-      analytical thinking and data interpretation to
-      support informed business and investment decisions.
-      I aim to develop expertise in financial analysis,
-      financial modelling and strategic decision-making
-      while contributing to organisational growth.
+      <div class="about-copy">
+        <p>
+          I am naturally drawn to challenges that require analytical
+          thinking, curiosity and a willingness to explore beyond the
+          obvious. Accounting and finance interest me because I enjoy
+          understanding the logic behind numbers, working through
+          complex calculations and discovering what financial
+          information reveals about a business.
+        </p>
+
+        <p>
+          Beyond academics, I bring initiative and a strong sense
+          of responsibility to the way I work. In collaborative
+          settings, I naturally take the lead, encourage open
+          communication and help teams move towards a common decision.
+        </p>
+
+        <p>
+          I enjoy developing unconventional ideas, presenting them
+          confidently and making complex topics easier for others
+          to understand.
+        </p>
+
+        <p>
+          I value emotional intelligence, empathy and principled
+          decision-making. Whether working independently or with
+          a team, I believe in taking ownership, maintaining
+          perspective under pressure and delivering work ahead
+          of deadlines.
+        </p>
+      </div>
+
+      <div class="about-highlight">
+        <h3>My career aspiration</h3>
+
+        <p>
+          To build a career as a financial analyst, developing the
+          ability to interpret financial information, evaluate
+          business performance and support informed financial
+          decisions through rigorous analysis.
+        </p>
+
+        <p>
+          I aim to combine my accounting foundation, analytical
+          mindset and growing technical capabilities to solve
+          practical business problems and create meaningful value.
+        </p>
+
+        <div class="principles">
+          <span>Analytical Thinking</span>
+          <span>Initiative</span>
+          <span>Leadership</span>
+          <span>Empathy</span>
+          <span>Creativity</span>
+          <span>Accountability</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section class="projects" id="projects">
+  <div class="container">
+
+    <p class="section-label">SELECTED WORK</p>
+    <h2 class="section-title">Projects & Applications</h2>
+
+    <p class="section-intro">
+      A selection of academic and technical projects where I have
+      applied classroom concepts to practical challenges.
+    </p>
+
+    <div class="project-grid">
+
+      <article class="project-card reveal">
+        <span class="project-number">01</span>
+        <p class="project-type">Programming · C++</p>
+        <h3>Personal Budget Manager</h3>
+
+        <p>
+          Developed a C++ based personal budgeting application,
+          applying programming concepts to a practical financial
+          management problem.
+        </p>
+
+        <ul>
+          <li>Connected programming logic with personal finance.</li>
+          <li>Applied C++ concepts to a real-world use case.</li>
+          <li>Explored structured financial tracking and budgeting.</li>
+        </ul>
+
+        <div class="tags">
+          <span>C++</span>
+          <span>Programming Logic</span>
+          <span>Personal Finance</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <span class="project-number">02</span>
+        <p class="project-type">Brand Development · October 2026</p>
+        <h3>AMBISCENTA</h3>
+
+        <p>
+          Developed a room fragrance brand targeting college
+          students and young adults, with affordable and
+          convenient room-freshening solutions.
+        </p>
+
+        <ul>
+          <li>Conducted market research involving 35 respondents.</li>
+          <li>Created brand identity, positioning and packaging.</li>
+          <li>Analysed competitors and customer preferences.</li>
+          <li>Generated ₹5,550 through promotional and selling activities.</li>
+        </ul>
+
+        <div class="tags">
+          <span>Market Research</span>
+          <span>Brand Strategy</span>
+          <span>Marketing</span>
+          <span>Sales</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <span class="project-number">03</span>
+        <p class="project-type">Marketing · September 2024</p>
+        <h3>Dot & Key Sunscreen</h3>
+
+        <p>
+          A brand awareness project focused on understanding
+          customer perceptions and communicating product value
+          through creative advertising.
+        </p>
+
+        <ul>
+          <li>Designed and conducted customer interviews.</li>
+          <li>Analysed product perceptions and preferences.</li>
+          <li>Developed a creative advertisement and tagline.</li>
+        </ul>
+
+        <div class="tags">
+          <span>Customer Research</span>
+          <span>Communication</span>
+          <span>Advertising</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <span class="project-number">04</span>
+        <p class="project-type">Research · Finance</p>
+        <h3>Cost of Capital & Capital Structure Analysis</h3>
+
+        <p>
+          A research-based case study examining the cost of capital
+          and capital structure of the power sector in India.
+        </p>
+
+        <ul>
+          <li>Applied corporate finance concepts.</li>
+          <li>Examined capital structure and cost of capital.</li>
+          <li>Contributed to a published research paper.</li>
+        </ul>
+
+        <div class="tags">
+          <span>Corporate Finance</span>
+          <span>WACC</span>
+          <span>Financial Research</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- INTERNSHIP -->
+
+<section class="internship" id="experience">
+  <div class="container">
+
+    <p class="section-label">PROFESSIONAL EXPOSURE</p>
+    <h2 class="section-title">Internship Experience</h2>
+
+    <p class="section-intro">
+      Translating academic knowledge into practical exposure
+      through accounting, taxation and financial reporting.
+    </p>
+
+    <div class="experience-box reveal">
+
+      <p class="experience-date">JUNE – JULY 2025</p>
+
+      <h3>Summer Intern</h3>
+
+      <p class="experience-company">
+        CA Nitesh Arora and Associates · Jalandhar, India
+      </p>
+
+      <p>
+        <strong>Study:</strong> The Transformative Impact of Digital
+        Tools on Tax Compliance and Financial Reporting: A Practical
+        Study in a CA Firm.
+      </p>
+
+      <ul>
+        <li>Handled GST compliance activities and filing of returns
+            for various clients.</li>
+
+        <li>Worked on Income Tax Return filing for individuals
+            and small businesses.</li>
+
+        <li>Managed physical and digital invoices and checked
+            mandatory invoice details.</li>
+
+        <li>Assisted in preparing and analysing financial statements.</li>
+
+        <li>Prepared net worth statements using clients' asset
+            and financial information.</li>
+
+        <li>Observed how digital tools support efficiency and
+            accuracy in accounting and tax compliance.</li>
+      </ul>
+
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+
+<section class="publications" id="publications">
+  <div class="container">
+
+    <p class="section-label">RESEARCH & ACADEMIC CONTRIBUTIONS</p>
+    <h2 class="section-title">Publications</h2>
+
+    <p class="section-intro">
+      Research and academic contributions reflecting my interest
+      in financial reporting, corporate finance and business analysis.
+    </p>
+
+    <article class="publication-card reveal">
+      <div class="pub-icon">✦</div>
+
+      <div>
+        <h3>Sustainability Reporting in Emerging Economies:
+          Institutional Challenges and Regulatory Evolution</h3>
+
+        <p>
+          Ncube, Mayibongwe & Dr. Rekha (2026). Pages 31–42.
+          In <em>Accounting for Sustainability: ESG, SDGs,
+          and the Future of Corporate Reporting.</em>
+        </p>
+
+        <p>Lovely Professional University Publication House.</p>
+        <span class="pub-link">BOOK CHAPTER · 2026</span>
+      </div>
+    </article>
+
+    <article class="publication-card reveal">
+      <div class="pub-icon">✦</div>
+
+      <div>
+        <h3>Cost of Capital and Capital Structure Analysis
+          of Power Sector in India: A Case Study</h3>
+
+        <p>
+          Ncube, M., et al. (2026). International Journal of
+          Scientific Research in Engineering and Management,
+          Volume 10, Issue 10, October 2026.
+        </p>
+
+        <p>DOI: 10.55041/IJSREM67982</p>
+
+        <a class="pub-link"
+           href="https://doi.org/10.55041/IJSREM67982"
+           target="_blank" rel="noopener noreferrer">
+           VIEW PUBLICATION ↗
+        </a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+  <div class="container">
+
+    <p class="section-label">CONTINUOUS LEARNING</p>
+    <h2 class="section-title">Certifications & Development</h2>
+
+    <p class="section-intro">
+      Building knowledge across finance, corporate strategy,
+      business management and professional skills.
+    </p>
+
+    <div class="cert-grid">
+
+      <article class="cert-card reveal">
+        <div class="cert-symbol">✧</div>
+        <h3>CFI Corporate Finance Professional Certificate</h3>
+        <p>LinkedIn Learning · October 2026</p>
+      </article>
+
+      <article class="cert-card reveal">
+        <div class="cert-symbol">✧</div>
+        <h3>Behavioral Finance Foundations</h3>
+        <p>November 2026</p>
+      </article>
+
+      <article class="cert-card reveal">
+        <div class="cert-symbol">✧</div>
+        <h3>International Business and Finance</h3>
+        <p>LinkedIn Learning · November 2026</p>
+      </article>
+
+      <article class="cert-card reveal">
+        <div class="cert-symbol">✧</div>
+        <h3>Operations Management Foundations</h3>
+        <p>LinkedIn Learning · November 2026</p>
+      </article>
+
+      <article class="cert-card reveal">
+        <div class="cert-symbol">✧</div>
+        <h3>Financial Planning and Analysis (FP&A) Foundations</h3>
+        <p>LinkedIn Learning · December 2026</p>
+      </article>
+
+      <article class="cert-card reveal">
+        <div class="cert-symbol">✧</div>
+        <h3>Human Skills for Managers Professional Certificate</h3>
+        <p>LinkedIn Learning · December 2026</p>
+      </article>
+
+    </div>
+    <p style="font-size:11px;color:#748092;margin-top:18px;">
+      Credential links can be added to individual certificates
+      once uploaded or verified.
     </p>
   </div>
 </section>
 
-<section id="projects" class="highlight">
-  <h2>Academic & Technical Projects</h2>
-  <p class="intro">
-    A selection of academic projects demonstrating my
-    understanding of finance, research and business analysis.
-  </p>
+<!-- SKILLS -->
 
-  <div class="card-container">
+<section class="skills" id="skills">
+  <div class="container">
 
-    <div class="card">
-      <h3>Macroeconomic Determinants of the Nifty 50</h3>
-      <p>
-        A research project examining the relationship between
-        selected macroeconomic variables and the performance
-        of India's Nifty 50 index over the period 2016–2026.
-      </p>
-      <ul>
-        <li>Monthly financial data analysis</li>
-        <li>Pearson correlation</li>
-        <li>Bivariate regression analysis</li>
-        <li>Microsoft Excel</li>
-      </ul>
-    </div>
+    <p class="section-label">WHAT I BRING TO THE TABLE</p>
+    <h2 class="section-title">Skills & Capabilities</h2>
 
-    <div class="card">
-      <h3>Cost of Capital Analysis – Company X</h3>
-      <p>
-        An academic financial analysis examining the cost
-        of equity, cost of debt and Weighted Average Cost
-        of Capital (WACC) over multiple financial years.
-      </p>
-      <ul>
-        <li>Capital Asset Pricing Model (CAPM)</li>
-        <li>Cost of debt calculation</li>
-        <li>WACC analysis</li>
-        <li>Financial interpretation</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h3>Business Operations Analysis</h3>
-      <p>
-        An industry-based academic study of sports goods
-        manufacturing operations, covering production
-        processes, capacity, quality inspection and
-        operational efficiency.
-      </p>
-      <ul>
-        <li>Production process analysis</li>
-        <li>Capacity and utilisation</li>
-        <li>Forecasting</li>
-        <li>Operational bottlenecks</li>
-      </ul>
-    </div>
-
-  </div>
-</section>
-
-<section id="skills">
-  <h2>Skills & Competencies</h2>
-  <p class="intro">
-    Skills developed through academic learning,
-    project work and professional development.
-  </p>
-
-  <h3>Finance & Analytical Skills</h3>
-  <div class="skills">
-    <span>Financial Analysis</span>
-    <span>WACC</span>
-    <span>CAPM</span>
-    <span>Ratio Analysis</span>
-    <span>Research Methods</span>
-    <span>Correlation Analysis</span>
-    <span>Regression Analysis</span>
-  </div>
-
-  <h3 style="margin-top:30px">Technical & Professional Skills</h3>
-  <div class="skills">
-    <span>Microsoft Excel</span>
-    <span>Data Interpretation</span>
-    <span>Report Writing</span>
-    <span>Problem Solving</span>
-    <span>Communication</span>
-    <span>Teamwork</span>
-  </div>
-</section>
-
-<section id="certifications" class="highlight">
-  <h2>Certifications & Skill Development</h2>
-  <p class="intro">
-    This section will showcase verified certifications
-    and professional learning achievements.
-  </p>
-
-  <div class="card-container">
-    <div class="card">
-      <h3>LinkedIn Learning</h3>
-      <p>
-        Professional courses relevant to Finance,
-        financial analysis and business skills.
-        Completed courses and certificates will
-        be added here.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Additional Professional Learning</h3>
-      <p>
-        Additional training in Excel, financial
-        modelling, data analytics and other relevant
-        areas will be documented as completed.
-      </p>
-    </div>
-  </div>
-</section>
-
-<section id="experience">
-  <h2>Industry Exposure & Activities</h2>
-
-  <div class="card-container">
-    <div class="card">
-      <h3>Stallion Sports – Jalandhar</h3>
-      <p>
-        Participated in an academic company visit to
-        understand sports goods manufacturing and
-        business operations.
-      </p>
-      <ul>
-        <li>Production process observation</li>
-        <li>Manufacturing layout and capacity</li>
-        <li>Quality inspection practices</li>
-        <li>Identification of production bottlenecks</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="highlight">
-  <h2>Research, Leadership & Development</h2>
-  <p class="intro">
-    This section will document research initiatives,
-    leadership responsibilities, volunteering,
-    competitions and other activities as applicable.
-  </p>
-
-  <div class="card development">
-    <h3>My Development Goals</h3>
-    <ul>
-      <li>Strengthen financial modelling capabilities.</li>
-      <li>Develop advanced Excel and data analytics skills.</li>
-      <li>Gain practical finance industry exposure.</li>
-      <li>Build a stronger professional network.</li>
-      <li>Participate in relevant competitions and activities.</li>
-    </ul>
-  </div>
-</section>
-
-<section id="contact">
-  <h2>Professional Profiles & Contact</h2>
-  <p class="intro">
-    I am continuously working towards strengthening
-    my academic knowledge and professional capabilities.
-    Connect with me through my professional profiles.
-  </p>
-
-  <div class="card">
-    <h3>GitHub</h3>
-    <p>
-      Explore my academic projects and digital portfolio
-      through my GitHub profile.
+    <p class="section-intro">
+      A combination of financial knowledge, technical capabilities
+      and interpersonal strengths.
     </p>
-    <a href="https://github.com/maishae21-cmd"
-       target="_blank">Visit My GitHub Profile</a>
+
+    <div class="skills-grid">
+
+      <div class="skill-box reveal">
+        <h3>Finance & Accounting</h3>
+        <div class="skill-list">
+          <span>Accounting</span>
+          <span>Financial Analysis</span>
+          <span>Corporate Finance</span>
+          <span>Taxation</span>
+          <span>GST Compliance</span>
+          <span>Financial Reporting</span>
+          <span>Financial Planning</span>
+        </div>
+      </div>
+
+      <div class="skill-box reveal">
+        <h3>Programming & Technology</h3>
+        <div class="skill-list">
+          <span>C</span>
+          <span>C++</span>
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>Microsoft Excel</span>
+          <span>Tally Prime</span>
+          <span>PowerPoint</span>
+          <span>Microsoft Word</span>
+        </div>
+      </div>
+
+      <div class="skill-box reveal">
+        <h3>Professional Strengths</h3>
+        <div class="skill-list">
+          <span>Leadership</span>
+          <span>Presentation</span>
+          <span>Communication</span>
+          <span>Problem Solving</span>
+          <span>Emotional Intelligence</span>
+          <span>Team Collaboration</span>
+          <span>Creative Thinking</span>
+          <span>Time Management</span>
+          <span>Empathy</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP AND VOLUNTEERING -->
+
+<section id="leadership">
+  <div class="container">
+
+    <p class="section-label">BEYOND THE CLASSROOM</p>
+    <h2 class="section-title">Leadership & Activities</h2>
+
+    <p class="section-intro">
+      Experiences that have shaped my ability to communicate,
+      collaborate, take initiative and contribute to communities.
+    </p>
+
+    <div class="leadership-grid">
+
+      <article class="leadership-card reveal">
+        <h3>Team Leadership & Collaboration</h3>
+        <p>
+          I naturally take initiative in group projects, help
+          organise responsibilities, encourage communication
+          and bring teams towards common decisions. I enjoy
+          developing creative approaches to presentations
+          and role-play activities.
+        </p>
+      </article>
+
+      <article class="leadership-card reveal">
+        <h3>Corporate Communications Lab</h3>
+        <p>
+          Competitive Group Discussion event · November 2026.
+          An opportunity to develop structured communication,
+          confidence and the ability to present ideas effectively.
+        </p>
+      </article>
+
+      <article class="leadership-card reveal">
+        <h3>Canvas of Thoughts</h3>
+        <p>
+          Competitive Picture Perception event · November 2026.
+          Focused on observation, interpretation, creativity
+          and presenting ideas clearly.
+        </p>
+      </article>
+
+      <article class="leadership-card reveal">
+        <h3>Community Development & Volunteering</h3>
+        <p>
+          Guru Nanak Mission Netarheen Bridh Ashram · June 2024.
+          Participated in community care, environmental awareness
+          and waste management activities, including community
+          clean-up initiatives.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+
+<section class="education" id="education">
+  <div class="container">
+
+    <p class="section-label">ACADEMIC FOUNDATION</p>
+    <h2 class="section-title">Education</h2>
+
+    <p class="section-intro">
+      My academic journey and the foundation behind my interest
+      in business, accounting and finance.
+    </p>
+
+    <div class="reveal">
+
+      <div class="edu-item">
+        <h3>Master of Business Administration</h3>
+        <p class="edu-year">2026 – 2028 · PRESENT</p>
+        <p>Lovely Professional University · Punjab, India</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Bachelor of Commerce</h3>
+        <p class="edu-year">2023 – 2026</p>
+        <p>Lovely Professional University · Punjab, India</p>
+        <p>CGPA: 9.14</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Advanced Level – Commercials</h3>
+        <p class="edu-year">2020 – 2021</p>
+        <p>Marist Brothers High · Dete, Zimbabwe</p>
+        <p>10 points</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Ordinary Level – Commercials</h3>
+        <p class="edu-year">2016 – 2019</p>
+        <p>St James High School · Nyamendlovu, Zimbabwe</p>
+        <p>4 As, 4 Bs and 1 C</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+  <div class="container">
+
+    <p class="section-label">LET'S CONNECT</p>
+    <h2 class="section-title">Good ideas begin with a conversation.</h2>
+
+    <p class="section-intro">
+      I am interested in opportunities to learn, collaborate
+      and contribute to meaningful work in finance, accounting
+      and business analysis.
+    </p>
+
+    <div class="contact-links">
+
+      <a href="mailto:maishae21@gmail.com">
+        ✉ Email Me
+      </a>
+
+      <a href="https://www.linkedin.com/in/mayibongwe-ncube-1056a4287/"
+         target="_blank" rel="noopener noreferrer">
+        LinkedIn ↗
+      </a>
+
+    </div>
   </div>
 </section>
 
 <footer>
-  <h3>Mayibongwe | MBA Finance</h3>
-  <p>Digital Professional Portfolio | 2026</p>
-  <p>Learning. Analysing. Growing.</p>
+  <div class="container">
+    <p>© 2026 Mayibongwe Ncube. Designed with <span>purpose</span>.</p>
+    <p>Finance · Analysis · Creativity · Leadership</p>
+  </div>
 </footer>
+
+<button id="backToTop"
+  aria-label="Back to top"
+  style="position:fixed;bottom:22px;right:22px;display:none;
+  border:none;background:#c6a56b;color:#101c30;
+  padding:12px 16px;border-radius:4px;cursor:pointer;
+  z-index:999;font-size:17px;">↑</button>
+
+<script>
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+  const isOpen = navLinks.classList.toggle('active');
+  menuToggle.setAttribute('aria-expanded', isOpen);
+  menuToggle.textContent = isOpen ? '×' : '☰';
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('active');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.textContent = '☰';
+  });
+});
+
+// SCROLL REVEAL ANIMATION
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(element => {
+  observer.observe(element);
+});
+
+// BACK TO TOP BUTTON
+
+const backToTop = document.getElementById('backToTop');
+
+window.addEventListener('scroll', () => {
+  backToTop.style.display = window.scrollY > 450
+    ? 'block'
+    : 'none';
+});
+
+backToTop.addEventListener('click', () => {
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
+});
+</script>
 
 </body>
 </html>
