@@ -621,5 +621,97 @@ backToTop.addEventListener('click', () => {
 });
 </script>
 
+<!-- CERTIFICATE IMAGE GALLERY -->
+<style>
+.certificate-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+.certificate-image-card {
+  background: white;
+  border: 1px solid #e7e7e2;
+  padding: 12px;
+  border-radius: 5px;
+  text-align: center;
+}
+.certificate-image-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  display: block;
+  background: #f7f6f2;
+  margin-bottom: 12px;
+}
+.certificate-image-card p {
+  color: #101c30;
+  font-size: 13px;
+  font-weight: 600;
+}
+.certificate-image-card a {
+  color: #98733e;
+  font-size: 12px;
+  font-weight: 700;
+}
+@media(max-width:700px) {
+  .certificate-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media(max-width:480px) {
+  .certificate-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
+<script>
+const certificateImages = [
+  {name: "Behavioral Finance", file: "BF.png"},
+  {name: "Corporate Finance Foundations", file: "CFI.png"},
+  {name: "Financial Planning and Analysis", file: "FPA.png"},
+  {name: "HRM Certificate", file: "HRM.PNG"},
+  {name: "International Business", file: "IBF.png"},
+  {name: "Operations Management", file: "OM.png"}
+];
+
+const certificateSection = document.querySelector("#certifications .container");
+
+if (certificateSection) {
+  const heading = document.createElement("div");
+  heading.innerHTML = `
+    <h3 style="font-family:'Playfair Display',serif;
+    color:#101c30;font-size:25px;margin-top:45px;">
+      Certificate Gallery
+    </h3>
+    <p style="color:#748092;font-size:13px;margin-top:8px;">
+      A visual collection of my completed learning programmes.
+      Select an image to view it in full size.
+    </p>
+  `;
+
+  const gallery = document.createElement("div");
+  gallery.className = "certificate-gallery";
+
+  certificateImages.forEach(cert => {
+    const path = "assets/certificates/" + cert.file;
+    gallery.innerHTML += `
+      <article class="certificate-image-card">
+        <a href="${path}" target="_blank">
+          <img src="${path}" alt="${cert.name}"
+               onerror="this.parentElement.parentElement.style.display='none'">
+        </a>
+        <p>${cert.name}</p>
+        <a href="${path}" target="_blank">VIEW CERTIFICATE ↗</a>
+      </article>
+    `;
+  });
+
+  certificateSection.appendChild(heading);
+  certificateSection.appendChild(gallery);
+}
+</script>
+
 </body>
 </html>
