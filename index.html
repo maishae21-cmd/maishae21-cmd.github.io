@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -60,15 +59,14 @@ nav{height:75px;display:flex;justify-content:space-between;align-items:center}
 .hero{min-height:690px;background:var(--navy);color:white;display:flex;align-items:center;padding-top:110px;overflow:hidden;position:relative}
 .hero:before{content:"";position:absolute;width:500px;height:500px;border:1px solid rgba(198,165,107,.16);border-radius:50%;right:-140px;top:100px;box-shadow:0 0 0 65px rgba(198,165,107,.025),0 0 0 130px rgba(198,165,107,.02)}
 .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:65px;position:relative;z-index:1}
-.hero-tag{color:var(--gold);letter-spacing:3px;font-size:11px;font-weight:700;margin-bottom:25px}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(43px,6vw,69px);line-height:1.13;font-weight:600;margin-bottom:24px}
+.hero-name{font-family:'Playfair Display',serif;color:var(--gold);font-size:clamp(22px,3vw,30px);font-weight:600;letter-spacing:1px;margin-bottom:14px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(28px,3.8vw,44px);line-height:1.2;font-weight:600;margin-bottom:22px}
 .hero h1 span{color:var(--gold)}
 .hero-description{color:#c4cdd9;max-width:570px;font-size:15px;margin-bottom:30px}
 .hero-buttons{display:flex;flex-wrap:wrap;gap:12px}
-.hero-photo{position:relative;max-width:310px;margin:auto}
-.hero-photo:before{content:"";position:absolute;inset:17px -17px -17px 17px;border:1px solid var(--gold)}
-.hero-photo img{width:100%;height:405px;object-fit:cover;object-position:center top;display:block;position:relative;background:#e9e9e5}
-.hero-caption{color:#aeb8c5;text-align:center;margin-top:25px;font-size:11px;letter-spacing:1px}
+.hero-photo{position:relative;width:min(310px,100%);aspect-ratio:1/1;margin:auto}
+.hero-photo:before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--gold);border-radius:50%}
+.hero-photo img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 15%;display:block;position:relative;background:#e9e9e5}
 
 /* STATS */
 .quick-facts{background:white;border-bottom:1px solid var(--line)}
@@ -84,20 +82,6 @@ nav{height:75px;display:flex;justify-content:space-between;align-items:center}
 .about-highlight{background:var(--navy);color:white;padding:32px;border-radius:5px;display:flex;flex-direction:column;justify-content:center}
 .about-highlight h3{font-family:'Playfair Display',serif;font-size:25px;margin-bottom:17px;color:var(--gold)}
 .about-highlight p{color:#d1d8e2;font-size:14px;margin-bottom:14px}
-.principles{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
-.principles span{border:1px solid rgba(255,255,255,.2);padding:7px 10px;color:#e2d4b8;font-size:10px;border-radius:3px}
-
-/* ROADMAP */
-.roadmap{background:white}
-.roadmap-table{width:100%;border-collapse:collapse;background:white;font-size:12px}
-.roadmap-table th{background:var(--navy);color:white;text-align:left;padding:14px}
-.roadmap-table td{padding:15px;border-bottom:1px solid var(--line);vertical-align:top}
-.roadmap-table tr:last-child td{border-bottom:0}
-.roadmap-table td:first-child{font-weight:700;color:var(--navy)}
-.roadmap-mobile{display:none}
-.roadmap-card{background:white;border:1px solid var(--line);padding:18px;border-radius:4px;margin-bottom:12px}
-.roadmap-card h3{font-family:'Playfair Display',serif;color:var(--navy);font-size:17px;margin-bottom:10px}
-.roadmap-card p{font-size:12px;color:var(--muted);margin:5px 0}
 
 /* PROJECTS */
 .projects{background:var(--white)}
@@ -142,6 +126,8 @@ nav{height:75px;display:flex;justify-content:space-between;align-items:center}
 .publication-card h3{color:var(--navy);font-family:'Playfair Display',serif;font-size:19px;margin-bottom:8px}
 .publication-card p{font-size:12px;color:var(--muted);margin-bottom:8px}
 .pub-link{color:#98733e;font-size:11px;font-weight:700}
+.pub-cover{display:block;width:150px;max-width:100%;border:1px solid var(--line);border-radius:4px;margin:12px 0;cursor:zoom-in;transition:transform .3s}
+.pub-cover:hover{transform:scale(1.03)}
 
 /* CERTIFICATIONS */
 .certifications{background:var(--cream)}
@@ -151,26 +137,29 @@ nav{height:75px;display:flex;justify-content:space-between;align-items:center}
 .cert-symbol{font-size:20px;color:var(--gold);margin-bottom:9px}
 .cert-card h3{font-size:14px;color:var(--navy);margin-bottom:8px}
 .cert-card p{font-size:11px;color:var(--muted);margin:5px 0}
-.cert-card .skills-gained{color:#596779;margin-top:10px}
-.cert-card .credential{font-size:10px}
+.cert-card{transition:transform .3s,box-shadow .3s,border-color .3s}
+.cert-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 12px 28px rgba(16,28,48,.07)}
+.cert-image{width:100%;height:170px;object-fit:contain;background:#f7f6f2;border:1px solid var(--line);border-radius:4px;margin:10px 0;cursor:zoom-in}
 
 /* SKILLS */
 .skills{background:white}
-.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
-.skill-box{border:1px solid var(--line);padding:23px;border-radius:4px}
-.skill-box h3{font-family:'Playfair Display',serif;color:var(--navy);font-size:19px;margin-bottom:14px}
-.skill-list{display:flex;flex-direction:column;gap:10px}
-.skill-item{font-size:11px;color:#566174;display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #f0f0ed;padding-bottom:7px}
-.skill-level{color:#98733e;font-size:10px;font-weight:700;white-space:nowrap}
-.strength-item{font-size:12px;color:#566174;padding:9px 0;border-bottom:1px solid #f0f0ed}
-.strength-item a{color:#98733e;font-weight:700;font-size:10px;margin-left:5px}
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.skill-box{border:1px solid var(--line);padding:26px;border-radius:4px}
+.skill-box h3{font-family:'Playfair Display',serif;color:var(--navy);font-size:20px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-block;padding:8px 15px;border:1px solid var(--line);background:#f7f6f2;border-radius:999px;font-size:12px;color:#44526a;transition:background .25s,color .25s,transform .25s,border-color .25s}
+.chip:hover{background:var(--navy);color:var(--gold);border-color:var(--navy);transform:translateY(-3px)}
+.skill-box .chip{opacity:0}
+.skill-box.visible .chip{animation:fadeUp .55s ease forwards;animation-delay:calc(var(--i,0) * 70ms)}
 
 /* LEADERSHIP */
 .leadership-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .leadership-card{background:white;border:1px solid var(--line);padding:25px;border-radius:4px}
 .leadership-card h3{font-family:'Playfair Display',serif;color:var(--navy);margin-bottom:10px;font-size:20px}
 .leadership-card p{font-size:12px;color:var(--muted);margin:7px 0}
-.volunteer-image{width:100%;height:210px;object-fit:contain;background:#f7f6f2;margin-top:12px;border:1px dashed var(--gold);padding:8px}
+.volunteer-image{width:100%;height:210px;object-fit:contain;background:#f7f6f2;margin-top:12px;border:1px solid var(--line);border-radius:4px;padding:8px;cursor:zoom-in}
+.activity-date{color:#a17e44;font-size:11px;letter-spacing:2px;font-weight:700}
+.activity-type{color:#98733e!important;font-weight:700;font-size:12px!important}
 
 /* EDUCATION */
 .education{background:var(--navy);color:white}
@@ -188,16 +177,25 @@ nav{height:75px;display:flex;justify-content:space-between;align-items:center}
 .contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
 .contact-links a{background:var(--navy);color:white;padding:12px 18px;font-size:12px;border-radius:3px;transition:.3s}
 .contact-links a:hover{background:#263d5c;color:var(--gold)}
-.profile-links{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;margin-top:24px}
-.profile-links a{color:#98733e;font-size:12px;font-weight:700}
 footer{background:#0a1423;color:#b9c2ce;padding:27px 0;text-align:center;font-size:11px}
 footer span{color:var(--gold)}
-.footer-links{display:flex;justify-content:center;gap:17px;flex-wrap:wrap;margin-top:12px}
-.footer-links a{color:var(--gold)}
 
 /* REVEAL + LIGHTBOX */
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
+.project-grid .reveal:nth-child(even),.cert-grid .reveal:nth-child(3n+2),.leadership-grid .reveal:nth-child(even){transition-delay:.12s}
+.cert-grid .reveal:nth-child(3n){transition-delay:.24s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes popIn{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+.hero-copy>*{opacity:0;animation:fadeUp .8s ease forwards}
+.hero-copy>*:nth-child(1){animation-delay:.1s}
+.hero-copy>*:nth-child(2){animation-delay:.25s}
+.hero-copy>*:nth-child(3){animation-delay:.4s}
+.hero-copy>*:nth-child(4){animation-delay:.55s}
+.hero-photo{animation:popIn 1s .3s ease both}
+.nav-links a:not(.nav-contact){position:relative}
+.nav-links a:not(.nav-contact):after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:1px;background:var(--gold);transition:width .3s}
+.nav-links a:not(.nav-contact):hover:after{width:100%}
 .lightbox{display:none;position:fixed;inset:0;background:rgba(5,12,23,.92);z-index:2000;align-items:center;justify-content:center;padding:25px}
 .lightbox.open{display:flex}
 .lightbox img{max-width:92vw;max-height:88vh;object-fit:contain;background:white}
@@ -211,8 +209,7 @@ footer span{color:var(--gold)}
  .hero-grid{grid-template-columns:1fr;text-align:center;gap:45px}
  .hero-description{margin-left:auto;margin-right:auto}
  .hero-buttons{justify-content:center}
- .hero-photo{max-width:250px}
- .hero-photo img{height:320px}
+ .hero-photo{width:min(250px,100%)}
  .about-grid{grid-template-columns:1fr;gap:25px}
  .cert-grid,.skills-grid{grid-template-columns:repeat(2,1fr)}
 }
@@ -224,15 +221,13 @@ footer span{color:var(--gold)}
  .hero{min-height:auto;padding-bottom:70px}
  .publication-card{padding:18px;gap:12px}
  .publication-card h3{font-size:16px}
- .roadmap-table{display:none}
- .roadmap-mobile{display:block}
  .internship-evidence{grid-template-columns:1fr}
  .internship-evidence img{height:230px}
  .nav-links a{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){
- *,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
- .reveal{opacity:1;transform:none}
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+ .reveal,.hero-copy>*,.skill-box .chip{opacity:1;transform:none}
 }
 </style>
 </head>
@@ -246,9 +241,9 @@ footer span{color:var(--gold)}
   <ul class="nav-links" id="navLinks">
     <li><a href="#home">Home</a></li>
     <li><a href="#about">About</a></li>
-    <li><a href="#roadmap">Roadmap</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#experience">Experience</a></li>
+    <li><a href="#activities">Activities</a></li>
     <li><a href="#publications">Research</a></li>
     <li><a href="#certifications">Certifications</a></li>
     <li><a href="#skills">Skills</a></li>
@@ -261,26 +256,24 @@ footer span{color:var(--gold)}
 <!-- HERO -->
 <section class="hero" id="home">
 <div class="container hero-grid">
-  <div class="reveal">
-    <p class="hero-tag">WELCOME TO MY PROFESSIONAL PORTFOLIO</p>
+  <div class="hero-copy">
+    <p class="hero-name">Mayibongwe Ncube</p>
     <h1>Numbers tell stories.<br>I enjoy discovering<br><span>what they reveal.</span></h1>
     <p class="hero-description">
-      I am Mayibongwe Ncube, an MBA Finance student with a strong interest
-      in accounting, financial analysis and analytical problem-solving.
-      I enjoy complex challenges, meaningful ideas and turning information
-      into insights.
+      I am a finance-focused professional with experience in cost of capital research,
+      financial statement analysis, GST and tax compliance, and business strategy.
+      This portfolio brings together my projects, publications, and certifications,
+      showcasing how I turn numbers into insight and insight into informed decisions.
     </p>
     <div class="hero-buttons">
       <a href="#projects" class="btn btn-gold">EXPLORE MY WORK ↗</a>
-      <a href="#contact" class="btn btn-outline" style="color:white">LET'S CONNECT</a>
       <a href="https://drive.google.com/file/d/18iDhLbPKeCaMKlZYVx3y1m2zr4zy7hVK/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="color:white">DOWNLOAD CV ↗</a>
     </div>
   </div>
-  <div class="reveal">
+  <div>
     <div class="hero-photo">
       <img src="assets/profile.png" alt="Portrait of Mayibongwe Ncube">
     </div>
-    <p class="hero-caption">MAYIBONGWE NCUBE · FINANCE & ANALYTICS</p>
   </div>
 </div>
 </section>
@@ -298,93 +291,47 @@ footer span{color:var(--gold)}
 <!-- ABOUT -->
 <section id="about">
 <div class="container">
-  <p class="section-label">A LITTLE ABOUT MY APPROACH</p>
-  <h2 class="section-title">More than numbers.<br>A way of thinking.</h2>
+  <h2 class="section-title">About me</h2>
   <div class="about-grid reveal">
     <div class="about-copy">
       <p>
-        I am naturally drawn to challenges that require analytical thinking,
-        curiosity and a willingness to explore beyond the obvious. Accounting
-        and finance interest me because I enjoy understanding the logic behind
-        numbers, working through complex calculations and discovering what
-        financial information reveals about a business.
+        I am a finance and accounting-focused professional with a Commerce background
+        and an MBA in Finance. My interest lies at the intersection of financial analysis,
+        corporate finance research, and practical problem-solving, turning financial
+        information into clear, decision-ready insight.
       </p>
       <p>
-        Beyond academics, I bring initiative and a strong sense of responsibility
-        to the way I work. In collaborative settings, I naturally take the lead,
-        encourage open communication and help teams move towards a common decision.
+        Driven by curiosity and attention to detail, I have worked across areas ranging
+        from cost of capital research and brand development projects to GST and income-tax
+        compliance in a CA firm, and I have built a C++ budgeting application to connect
+        programming with personal finance. I value continuous learning, structured thinking,
+        and bridging the gap between raw financial data and sound business decisions.
       </p>
       <p>
-        I enjoy developing unconventional ideas, presenting them confidently
-        and making complex topics easier for others to understand.
-      </p>
-      <p>
-        I value emotional intelligence, empathy and principled decision-making.
-        Whether working independently or with a team, I believe in taking
-        ownership, maintaining perspective under pressure and delivering
-        work ahead of deadlines.
+        Beyond academics, I bring initiative and a strong sense of responsibility to the way
+        I work. In collaborative settings, I naturally take the lead, encourage open
+        communication and help teams move towards a common decision.
       </p>
     </div>
     <div class="about-highlight">
-      <h3>My career aspiration</h3>
+      <h3>Career aspirations</h3>
       <p>
-        I aim to build a career as a financial analyst in corporate finance,
-        where I can evaluate business performance, interpret financial
-        statements and support investment and financing decisions.
+        I aim to build a career as a financial analyst in corporate finance, where I can
+        evaluate business performance, interpret financial statements and support investment
+        and financing decisions.
       </p>
       <p>
-        In the short term (2026–28), I am using my MBA to strengthen financial
-        modelling, valuation and data-analysis skills, and to gain a summer
-        internship in corporate finance. In the longer term, I want to grow
-        into a senior analyst role, supported by a recognised credential
-        such as CFA Level I.
+        In the short term (2026-28), I am using my MBA to strengthen financial modelling,
+        valuation and data-analysis skills, and to gain a summer internship in corporate
+        finance. In the longer term, I want to grow into a senior analyst role, supported by
+        a recognised credential such as CFA Level I.
       </p>
       <p>
-        My foundation is a B.Com (CGPA 9.14), a published research paper on
-        cost of capital in India's power sector, and practical exposure to
-        GST and income-tax compliance in a CA firm.
+        My foundation is a B.Com (CGPA 9.14), a published research paper on cost of capital
+        in India's power sector, and practical exposure to GST and income-tax compliance in
+        a CA firm.
       </p>
-      <div class="principles">
-        <span>Analytical Thinking</span><span>Initiative</span>
-        <span>Leadership</span><span>Empathy</span>
-        <span>Creativity</span><span>Accountability</span>
-      </div>
     </div>
-  </div>
-</div>
-</section>
-
-<!-- DEVELOPMENT ROADMAP -->
-<section class="roadmap" id="roadmap">
-<div class="container">
-  <p class="section-label">CONTINUOUS IMPROVEMENT</p>
-  <h2 class="section-title">Development Roadmap</h2>
-  <p class="section-intro">
-    A portfolio is a work in progress, so here is where I plan to strengthen
-    mine over the next two terms.
-  </p>
-
-  <table class="roadmap-table">
-    <thead>
-      <tr><th>Area to improve</th><th>Why it matters</th><th>Planned action</th><th>Target</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>Financial modelling in Excel</td><td>Core tool for a financial analyst</td><td>Build a 3-statement model and a DCF for a listed company</td><td>[Month 2027]</td></tr>
-      <tr><td>Data analysis and visualisation</td><td>My "Analytics" positioning needs hands-on proof</td><td>Learn Power BI and basic SQL; publish one dashboard</td><td>[Month 2027]</td></tr>
-      <tr><td>Code and project evidence</td><td>My C++ Budget Manager has no public repository yet</td><td>Publish it on GitHub with a README and screenshots</td><td>[This week]</td></tr>
-      <tr><td>Industry exposure</td><td>My experience so far is in tax and compliance</td><td>Seek a finance or FP&A internship or live project</td><td>[Summer 2027]</td></tr>
-      <tr><td>Professional credentials</td><td>Adds verifiable proof of skills</td><td>Work toward CFA Level I or equivalent</td><td>[Date]</td></tr>
-      <tr><td>Portfolio evidence</td><td>Some entries need supporting documents</td><td>Add certificates, photos and project files to each section</td><td>Ongoing</td></tr>
-    </tbody>
-  </table>
-
-  <div class="roadmap-mobile">
-    <article class="roadmap-card"><h3>Financial modelling in Excel</h3><p><strong>Why:</strong> Core tool for a financial analyst</p><p><strong>Action:</strong> Build a 3-statement model and a DCF for a listed company</p><p><strong>Target:</strong> [Month 2027]</p></article>
-    <article class="roadmap-card"><h3>Data analysis and visualisation</h3><p><strong>Why:</strong> My "Analytics" positioning needs hands-on proof</p><p><strong>Action:</strong> Learn Power BI and basic SQL; publish one dashboard</p><p><strong>Target:</strong> [Month 2027]</p></article>
-    <article class="roadmap-card"><h3>Code and project evidence</h3><p><strong>Why:</strong> My C++ Budget Manager has no public repository yet</p><p><strong>Action:</strong> Publish it on GitHub with a README and screenshots</p><p><strong>Target:</strong> [This week]</p></article>
-    <article class="roadmap-card"><h3>Industry exposure</h3><p><strong>Why:</strong> My experience so far is in tax and compliance</p><p><strong>Action:</strong> Seek a finance or FP&A internship or live project</p><p><strong>Target:</strong> [Summer 2027]</p></article>
-    <article class="roadmap-card"><h3>Professional credentials</h3><p><strong>Why:</strong> Adds verifiable proof of skills</p><p><strong>Action:</strong> Work toward CFA Level I or equivalent</p><p><strong>Target:</strong> [Date]</p></article>
-    <article class="roadmap-card"><h3>Portfolio evidence</h3><p><strong>Why:</strong> Some entries need supporting documents</p><p><strong>Action:</strong> Add certificates, photos and project files to each section</p><p><strong>Target:</strong> Ongoing</p></article>
   </div>
 </div>
 </section>
@@ -417,9 +364,7 @@ footer span{color:var(--gold)}
       </ul>
       <div class="tags"><span>C++</span><span>Programming Logic</span><span>Personal Finance</span></div>
       <div class="evidence-row">
-        <span class="evidence-placeholder">[ADD: View code link]</span>
-        <span class="evidence-placeholder">[ADD: View screenshots]</span>
-        <span class="evidence-placeholder">[ADD: View report/deck]</span>
+        <a class="btn btn-gold" href="https://www.linkedin.com/feed/update/urn:li:activity:7431263485407215616/" target="_blank" rel="noopener noreferrer">Post | LinkedIn ↗</a>
       </div>
     </article>
 
@@ -442,8 +387,6 @@ footer span{color:var(--gold)}
       <div class="tags"><span>Market Research</span><span>Brand Strategy</span><span>Marketing</span><span>Sales</span></div>
       <div class="evidence-row">
         <a class="btn btn-dark" href="assets/certificates/Ambiscenta%20.png" target="_blank" rel="noopener noreferrer">View project image ↗</a>
-        <span class="evidence-placeholder">[ADD: View screenshots]</span>
-        <span class="evidence-placeholder">[ADD: View report/deck]</span>
       </div>
     </article>
 
@@ -462,11 +405,6 @@ footer span{color:var(--gold)}
         <li>Developed a creative advertisement and tagline.</li>
       </ul>
       <div class="tags"><span>Customer Research</span><span>Communication</span><span>Advertising</span></div>
-      <div class="evidence-row">
-        <span class="evidence-placeholder">[ADD: View code link]</span>
-        <span class="evidence-placeholder">[ADD: View screenshots]</span>
-        <span class="evidence-placeholder">[ADD: View report/deck]</span>
-      </div>
     </article>
 
     <!-- PROJECT 4 -->
@@ -477,7 +415,7 @@ footer span{color:var(--gold)}
       <p>A research-based case study examining the cost of capital and capital structure of JSW Energy across financial years.</p>
       <p class="project-meta"><strong>Role:</strong> Financial analysis and case study</p>
       <p class="project-meta"><strong>Tools:</strong> CAPM, WACC, beta analysis and financial research</p>
-      <p class="project-meta"><strong>Outcome:</strong> Evaluated the company's cost of capital and capital structure. Key findings: <span class="placeholder">[ADD: 1–2 key findings from your report]</span></p>
+      <p class="project-meta"><strong>Outcome:</strong> Evaluated the company's cost of capital and capital structure.</p>
       <ul>
         <li>Applied corporate finance concepts to a company case study.</li>
         <li>Examined capital structure and cost of capital.</li>
@@ -486,8 +424,6 @@ footer span{color:var(--gold)}
       <div class="tags"><span>Corporate Finance</span><span>WACC</span><span>CAPM</span><span>Financial Research</span></div>
       <div class="evidence-row">
         <a class="btn btn-gold" href="https://drive.google.com/file/d/1vHVgbGp1E3ymmuelQ_ZEUP3ijCtBbd15/view?usp=sharing" target="_blank" rel="noopener noreferrer">View report ↗</a>
-        <span class="evidence-placeholder">[ADD: View screenshots]</span>
-        <span class="evidence-placeholder">[ADD: View code, if applicable]</span>
       </div>
     </article>
 
@@ -508,8 +444,6 @@ footer span{color:var(--gold)}
       <div class="tags"><span>Nifty 50</span><span>Excel</span><span>Correlation</span><span>Regression</span><span>Financial Analytics</span></div>
       <div class="evidence-row">
         <a class="btn btn-gold" href="https://docs.google.com/spreadsheets/d/12U_Rga_qHQXHQkwGPqTAI_p7oklsbGA_/edit?usp=sharing&amp;ouid=114096129000218839014&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">View analysis spreadsheet ↗</a>
-        <span class="evidence-placeholder">[ADD: View screenshots]</span>
-        <span class="evidence-placeholder">[ADD: View report/deck]</span>
       </div>
     </article>
 
@@ -519,9 +453,6 @@ footer span{color:var(--gold)}
       <p class="project-type">Financial Analysis · Ratio Analysis</p>
       <h3>HCL Infosystems vs Control Print</h3>
       <p>A comparative financial ratio analysis of HCL Infosystems and Control Print.</p>
-      <p class="project-meta"><strong>Role:</strong> <span class="placeholder">[ADD: Your role in the analysis]</span></p>
-      <p class="project-meta"><strong>Tools:</strong> <span class="placeholder">[ADD: Excel / financial statements / ratios used]</span></p>
-      <p class="project-meta"><strong>Outcome:</strong> <span class="placeholder">[ADD: Main findings and conclusion from your report]</span></p>
       <ul>
         <li>Compared the financial performance of the two companies.</li>
         <li>Examined relevant financial ratios.</li>
@@ -530,8 +461,6 @@ footer span{color:var(--gold)}
       <div class="tags"><span>Ratio Analysis</span><span>Financial Statements</span><span>Company Comparison</span></div>
       <div class="evidence-row">
         <a class="btn btn-gold" href="https://drive.google.com/file/d/1Rwo_6bsLpT-3b6vtp79kcRIHpxclQo3L/view?usp=sharing" target="_blank" rel="noopener noreferrer">View analysis report ↗</a>
-        <span class="evidence-placeholder">[ADD: View screenshots]</span>
-        <span class="evidence-placeholder">[ADD: View code, if applicable]</span>
       </div>
     </article>
 
@@ -539,11 +468,11 @@ footer span{color:var(--gold)}
 </div>
 </section>
 
-<!-- EXPERIENCE & COMPETITIONS -->
+<!-- EXPERIENCE -->
 <section class="experience" id="experience">
 <div class="container">
-  <p class="section-label">PROFESSIONAL & CO-CURRICULAR EXPOSURE</p>
-  <h2 class="section-title">Experience & Competitions</h2>
+  <p class="section-label">PROFESSIONAL EXPOSURE</p>
+  <h2 class="section-title">Experience</h2>
   <p class="section-intro">
     Practical exposure and activities that have helped me develop
     professional knowledge, communication and presentation skills.
@@ -578,27 +507,27 @@ footer span{color:var(--gold)}
     </div>
   </article>
 
-  <article class="experience-item reveal">
-    <p class="experience-date">NOVEMBER 2026</p>
-    <h3>Corporate Communications Lab</h3>
-    <p class="experience-company">Competitive Group Discussion Event</p>
-    <p>Participated in a competitive group discussion event focused on structured communication, confidence and presenting ideas effectively.</p>
-    <p class="project-meta"><strong>Result:</strong> <span class="placeholder">[ADD: Participation / position / award, if applicable]</span></p>
-    <div class="evidence-row">
-      <span class="evidence-placeholder">[ADD: View certificate/letter]</span>
-    </div>
-  </article>
+</div>
+</section>
 
-  <article class="experience-item reveal">
-    <p class="experience-date">NOVEMBER 2026</p>
-    <h3>Canvas of Thoughts</h3>
-    <p class="experience-company">Competitive Picture Perception Event</p>
-    <p>Participated in a picture perception event involving observation, interpretation, creativity and presenting ideas clearly.</p>
-    <p class="project-meta"><strong>Result:</strong> <span class="placeholder">[ADD: Participation / position / award, if applicable]</span></p>
-    <div class="evidence-row">
-      <span class="evidence-placeholder">[ADD: View certificate/letter]</span>
-    </div>
-  </article>
+<!-- EXTRA / CO-CURRICULAR ACTIVITIES -->
+<section class="activities" id="activities">
+<div class="container">
+  <h2 class="section-title">Extra / Co-Curricular Activities</h2>
+  <div class="leadership-grid">
+    <article class="leadership-card reveal">
+      <p class="activity-date">NOVEMBER 2026</p>
+      <h3>Canvas of Thoughts</h3>
+      <p class="activity-type">Competitive Picture Perception Event</p>
+      <p>Participated in a picture perception event involving observation, interpretation, creativity and presenting ideas clearly.</p>
+    </article>
+    <article class="leadership-card reveal">
+      <p class="activity-date">NOVEMBER 2026</p>
+      <h3>Corporate Communications Lab</h3>
+      <p class="activity-type">Competitive Group Discussion Event</p>
+      <p>Participated in a competitive group discussion event focused on structured communication, confidence and presenting ideas effectively.</p>
+    </article>
+  </div>
 </div>
 </section>
 
@@ -618,8 +547,8 @@ footer span{color:var(--gold)}
       <h3>Sustainability Reporting in Emerging Economies: Institutional Challenges and Regulatory Evolution</h3>
       <p>Ncube, Mayibongwe & Dr. Rekha (2026). Pages 31–42. In <em>Accounting for Sustainability: ESG, SDGs, and the Future of Corporate Reporting.</em></p>
       <p>Lovely Professional University Publication House.</p>
-      <p><strong>ISBN:</strong> <span class="placeholder">[ADD: Book ISBN]</span></p>
-      <p><strong>Book cover:</strong> <span class="placeholder">[ADD: Book cover image/link]</span></p>
+      <p><strong>ISBN:</strong> 978-81-69014-85-4</p>
+      <img class="pub-cover lightbox-image" src="assets/Book%20cover%20image.png" alt="Book cover: Accounting for Sustainability: ESG, SDGs, and the Future of Corporate Reporting">
       <span class="pub-link">BOOK CHAPTER · 2026</span>
     </div>
   </article>
@@ -629,9 +558,10 @@ footer span{color:var(--gold)}
     <div>
       <h3>Cost of Capital and Capital Structure Analysis of Power Sector in India: A Case Study</h3>
       <p>Ncube, M., et al. (2026). <em>International Journal of Scientific Research in Engineering and Management</em>, Volume 10, Issue 10, October 2026.</p>
-      <p><strong>Full co-author list:</strong> <span class="placeholder">[ADD: Confirm and enter the complete co-author names in publication order]</span></p>
       <p>DOI: 10.55041/IJSREM67982</p>
       <a class="pub-link" href="https://doi.org/10.55041/IJSREM67982" target="_blank" rel="noopener noreferrer">VIEW PUBLICATION ↗</a>
+      &nbsp;·&nbsp;
+      <a class="pub-link" href="assets/Mayibongwe_Ncube_Publication_Certificate.pdf" target="_blank" rel="noopener noreferrer">VIEW PUBLICATION CERTIFICATE ↗</a>
     </div>
   </article>
 </div>
@@ -652,41 +582,33 @@ footer span{color:var(--gold)}
     <article class="cert-card reveal">
       <div class="cert-symbol">✧</div>
       <h3>CFI Corporate Finance Foundations Professional Certificate</h3>
-      <p><strong>Issuer:</strong> LinkedIn Learning</p>
       <p><strong>Date:</strong> October 31, 2026</p>
-      <p class="credential"><strong>Credential ID:</strong> <span class="placeholder">[ADD: Credential ID]</span></p>
-      <p class="credential"><strong>Verify:</strong> <span class="placeholder">[ADD: Verification link]</span></p>
-      <p class="skills-gained"><strong>Skills gained:</strong> Corporate finance, financial statement analysis and Excel.</p>
+      <img class="cert-image lightbox-image" src="assets/certificates/CFI.png" alt="CFI Corporate Finance Foundations Professional Certificate certificate">
+      <a class="pub-link" href="assets/certificates/CFI.pdf" target="_blank" rel="noopener noreferrer">VIEW PDF CERTIFICATE ↗</a>
     </article>
 
     <article class="cert-card reveal">
       <div class="cert-symbol">✧</div>
       <h3>Behavioral Finance Foundations</h3>
-      <p><strong>Issuer:</strong> <span class="placeholder">[ADD: Issuer]</span></p>
       <p><strong>Date:</strong> November 2026</p>
-      <p class="credential"><strong>Credential ID:</strong> <span class="placeholder">[ADD: Credential ID]</span></p>
-      <p class="credential"><strong>Verify:</strong> <span class="placeholder">[ADD: Verification link]</span></p>
-      <p class="skills-gained"><strong>Skills gained:</strong> <span class="placeholder">[ADD: Confirm skills covered]</span></p>
+      <img class="cert-image lightbox-image" src="assets/certificates/BF.png" alt="Behavioral Finance Foundations certificate">
+      <a class="pub-link" href="assets/certificates/Behavioral%20Finance.pdf" target="_blank" rel="noopener noreferrer">VIEW PDF CERTIFICATE ↗</a>
     </article>
 
     <article class="cert-card reveal">
       <div class="cert-symbol">✧</div>
       <h3>International Business and Finance</h3>
-      <p><strong>Issuer:</strong> LinkedIn Learning</p>
       <p><strong>Date:</strong> November 2026</p>
-      <p class="credential"><strong>Credential ID:</strong> <span class="placeholder">[ADD: Credential ID]</span></p>
-      <p class="credential"><strong>Verify:</strong> <span class="placeholder">[ADD: Verification link]</span></p>
-      <p class="skills-gained"><strong>Skills gained:</strong> <span class="placeholder">[ADD: Confirm skills covered]</span></p>
+      <img class="cert-image lightbox-image" src="assets/certificates/IBF.png" alt="International Business and Finance certificate">
+      <a class="pub-link" href="assets/certificates/International%20Business.pdf" target="_blank" rel="noopener noreferrer">VIEW PDF CERTIFICATE ↗</a>
     </article>
 
     <article class="cert-card reveal">
       <div class="cert-symbol">✧</div>
       <h3>Financial Planning and Analysis (FP&A) Foundations</h3>
-      <p><strong>Issuer:</strong> LinkedIn Learning</p>
       <p><strong>Date:</strong> December 2026</p>
-      <p class="credential"><strong>Credential ID:</strong> <span class="placeholder">[ADD: Credential ID]</span></p>
-      <p class="credential"><strong>Verify:</strong> <span class="placeholder">[ADD: Verification link]</span></p>
-      <p class="skills-gained"><strong>Skills gained:</strong> <span class="placeholder">[ADD: Confirm skills covered]</span></p>
+      <img class="cert-image lightbox-image" src="assets/certificates/FPA.png" alt="Financial Planning and Analysis (FP&A) Foundations certificate">
+      <a class="pub-link" href="assets/certificates/Financial%20Planing%20Certificate.pdf" target="_blank" rel="noopener noreferrer">VIEW PDF CERTIFICATE ↗</a>
     </article>
   </div>
 
@@ -695,31 +617,24 @@ footer span{color:var(--gold)}
     <article class="cert-card reveal">
       <div class="cert-symbol">✧</div>
       <h3>Operations Management Foundations</h3>
-      <p><strong>Issuer:</strong> LinkedIn Learning</p>
       <p><strong>Date:</strong> November 2026</p>
-      <p class="credential"><strong>Credential ID:</strong> <span class="placeholder">[ADD: Credential ID]</span></p>
-      <p class="credential"><strong>Verify:</strong> <span class="placeholder">[ADD: Verification link]</span></p>
-      <p class="skills-gained"><strong>Skills gained:</strong> <span class="placeholder">[ADD: Confirm skills covered]</span></p>
+      <img class="cert-image lightbox-image" src="assets/certificates/OM.png" alt="Operations Management Foundations certificate">
+      <a class="pub-link" href="assets/certificates/Operations%20Management.pdf" target="_blank" rel="noopener noreferrer">VIEW PDF CERTIFICATE ↗</a>
     </article>
 
     <article class="cert-card reveal">
       <div class="cert-symbol">✧</div>
       <h3>Human Resource Management (HRM)</h3>
-      <p><strong>Issuer:</strong> <span class="placeholder">[ADD: Issuer]</span></p>
-      <p><strong>Date:</strong> <span class="placeholder">[ADD: Completion date]</span></p>
-      <p class="credential"><strong>Credential ID:</strong> <span class="placeholder">[ADD: Credential ID]</span></p>
-      <p class="credential"><strong>Verify:</strong> <span class="placeholder">[ADD: Verification link]</span></p>
-      <p class="skills-gained"><strong>Skills gained:</strong> <span class="placeholder">[ADD: Confirm skills covered]</span></p>
+      <img class="cert-image lightbox-image" src="assets/certificates/HRM.PNG" alt="Human Resource Management (HRM) certificate">
+      <a class="pub-link" href="assets/certificates/HRM.PNG" target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
     </article>
 
     <article class="cert-card reveal">
       <div class="cert-symbol">✧</div>
       <h3>Human Skills for Managers Professional Certificate</h3>
-      <p><strong>Issuer:</strong> LinkedIn Learning</p>
       <p><strong>Date:</strong> December 2026</p>
-      <p class="credential"><strong>Credential ID:</strong> <span class="placeholder">[ADD: Credential ID]</span></p>
-      <p class="credential"><strong>Verify:</strong> <span class="placeholder">[ADD: Verification link]</span></p>
-      <p class="skills-gained"><strong>Skills gained:</strong> <span class="placeholder">[ADD: Confirm skills covered]</span></p>
+      <img class="cert-image lightbox-image" src="assets/certificates/Human%20Skills%20for%20Managers.png" alt="Human Skills for Managers Professional Certificate certificate">
+      <a class="pub-link" href="assets/certificates/Human%20Skills%20for%20Managers.png" target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
     </article>
   </div>
 </div>
@@ -734,43 +649,30 @@ footer span{color:var(--gold)}
 
   <div class="skills-grid">
     <div class="skill-box reveal">
-      <h3>Finance & Accounting</h3>
-      <div class="skill-list">
-        <div class="skill-item">Accounting <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">Financial Analysis <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">Corporate Finance <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">Taxation <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">GST Compliance <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">Financial Reporting <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">Financial Planning <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">Excel <span class="skill-level">[ADD: Level]</span></div>
+      <h3>Technical Skills</h3>
+      <div class="chips">
+        <span class="chip">Microsoft Excel</span>
+        <span class="chip">Tally Prime</span>
+        <span class="chip">Microsoft Word</span>
+        <span class="chip">Microsoft PowerPoint</span>
+        <span class="chip">C</span>
+        <span class="chip">C++</span>
+        <span class="chip">HTML5</span>
+        <span class="chip">CSS3</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">Financial Analysis</span>
       </div>
     </div>
-
     <div class="skill-box reveal">
-      <h3>Programming & Technology</h3>
-      <div class="skill-list">
-        <div class="skill-item">C <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">C++ <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">HTML5 <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">CSS3 <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">JavaScript <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">Tally Prime <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">PowerPoint <span class="skill-level">[ADD: Level]</span></div>
-        <div class="skill-item">Microsoft Word <span class="skill-level">[ADD: Level]</span></div>
+      <h3>Soft Skills</h3>
+      <div class="chips">
+        <span class="chip">Communication skills</span>
+        <span class="chip">Time management</span>
+        <span class="chip">Problem solving skills</span>
+        <span class="chip">Emotional Intelligence</span>
       </div>
-    </div>
-
-    <div class="skill-box reveal">
-      <h3>Professional Strengths</h3>
-      <div class="strength-item">Leadership <a href="#leadership">Evidence: Leadership story</a></div>
-      <div class="strength-item">Presentation <a href="#experience">Evidence: Competitions</a></div>
-      <div class="strength-item">Communication <a href="#experience">Evidence: Group discussion</a></div>
-      <div class="strength-item">Problem Solving <a href="#projects">Evidence: Projects</a></div>
-      <div class="strength-item">Creative Thinking <a href="#projects">Evidence: AMBISCENTA</a></div>
     </div>
   </div>
-  <p class="small-note" style="margin-top:18px">Please confirm the proficiency labels and replace each [ADD: Level] with Beginner, Intermediate or Advanced as appropriate.</p>
 </div>
 </section>
 
@@ -781,29 +683,20 @@ footer span{color:var(--gold)}
   <h2 class="section-title">Leadership & Volunteering</h2>
   <p class="section-intro">Experiences that have shaped my ability to communicate, collaborate, take initiative and contribute to communities.</p>
 
-  <article class="leadership-card reveal" style="margin-bottom:20px">
-    <h3>Team Leadership & Collaboration</h3>
-    <p><strong>Situation:</strong> <span class="placeholder">[ADD: Describe a specific group-project situation or challenge]</span></p>
-    <p><strong>My role:</strong> <span class="placeholder">[ADD: Explain your responsibility in the team]</span></p>
-    <p><strong>Action:</strong> <span class="placeholder">[ADD: Explain how you organised the group, encouraged communication or resolved a disagreement]</span></p>
-    <p><strong>Result:</strong> <span class="placeholder">[ADD: State the outcome and what you learned]</span></p>
-  </article>
-
   <div class="leadership-grid">
     <article class="leadership-card reveal">
       <h3>Community Development & Volunteering</h3>
       <p><strong>Organisation:</strong> Guru Nanak Mission Netarheen Bridh Ashram</p>
       <p><strong>Date:</strong> June 2024</p>
       <p>Participated in community care, environmental awareness and waste management activities, including community clean-up initiatives.</p>
-      <div class="placeholder">[ADD: Upload volunteering photo or certificate to assets/volunteering/]</div>
-      <img class="volunteer-image" src="assets/volunteering/volunteering-photo.png" alt="Volunteering photograph placeholder" onerror="this.style.display='none'">
-      <p class="small-note">Replace the image path above when the volunteering photograph or certificate has been uploaded.</p>
+      <!-- REPLACE the file name below with your community certificate's exact name in the assets folder -->
+      <img class="volunteer-image lightbox-image" src="assets/certificates/CDP Certificate.png" alt="Community development and volunteering certificate" onerror="this.style.display='none'">
     </article>
 
     <article class="leadership-card reveal">
       <h3>Creative Team Contributions</h3>
       <p>I enjoy developing creative approaches to presentations and role-play activities, helping teams organise ideas and work towards common decisions.</p>
-      <p><strong>Evidence:</strong> <a class="pub-link" href="#projects">See project work</a> and <a class="pub-link" href="#experience">competition participation</a>.</p>
+      <p><strong>Evidence:</strong> <a class="pub-link" href="#projects">See project work</a> and <a class="pub-link" href="#activities">competition participation</a>.</p>
     </article>
   </div>
 </div>
@@ -860,10 +753,6 @@ footer span{color:var(--gold)}
     <a href="https://github.com/maishae21-cmd" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     <a href="https://drive.google.com/file/d/18iDhLbPKeCaMKlZYVx3y1m2zr4zy7hVK/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download CV ↗</a>
   </div>
-  <div class="profile-links">
-    <a href="https://github.com/maishae21-cmd" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-    <a href="https://www.linkedin.com/in/mayibongwe-ncube-1056a4287/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
-  </div>
 </div>
 </section>
 
@@ -871,11 +760,6 @@ footer span{color:var(--gold)}
 <div class="container">
   <p>© 2026 Mayibongwe Ncube. Designed with <span>purpose</span>.</p>
   <p>Financial Analysis · Corporate Finance · Excel · Research</p>
-  <div class="footer-links">
-    <a href="https://github.com/maishae21-cmd" target="_blank" rel="noopener noreferrer">GitHub</a>
-    <a href="https://www.linkedin.com/in/mayibongwe-ncube-1056a4287/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    <a href="https://drive.google.com/file/d/18iDhLbPKeCaMKlZYVx3y1m2zr4zy7hVK/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download CV</a>
-  </div>
 </div>
 </footer>
 
@@ -921,6 +805,9 @@ const observer=new IntersectionObserver(entries=>{
 },{threshold:0.12});
 
 document.querySelectorAll('.reveal').forEach(element=>observer.observe(element));
+
+// SKILL CHIP STAGGER
+document.querySelectorAll('.skill-box .chip').forEach((chip,i)=>chip.style.setProperty('--i',i%10));
 
 // BACK TO TOP
 const backToTop=document.getElementById('backToTop');
