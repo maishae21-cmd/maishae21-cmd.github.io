@@ -85,19 +85,7 @@ nav{height:75px;display:flex;justify-content:space-between;align-items:center}
 
 /* PROJECTS */
 .projects{background:var(--white)}
-.project-grid{display:grid;.slider-wrap{position:relative}
-.project-grid{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 4px 30px;scrollbar-width:thin;scrollbar-color:var(--gold) #e9e9e5;-webkit-overflow-scrolling:touch}
-.project-grid .project-card{flex:0 0 calc((100% - 22px)/2);scroll-snap-align:start}
-.slider-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:var(--navy);color:var(--gold);font-size:26px;line-height:1;cursor:pointer;transition:.25s}
-.slider-btn:not(:disabled):hover{background:var(--gold);color:var(--navy)}
-.slider-btn:disabled{opacity:.3;cursor:default}
-.slider-btn.prev{left:-18px}
-.slider-btn.next{right:-18px}
-@media(max-width:900px){
- .project-grid .project-card{flex:0 0 85%}
- .slider-btn.prev{left:-6px}
- .slider-btn.next{right:-6px}
-}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 .project-card{border:1px solid var(--line);border-radius:5px;padding:27px;transition:.3s;background:white;min-width:0}
 .project-card:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 12px 30px rgba(16,28,48,.07)}
 .project-number{color:var(--gold);font-family:'Playfair Display',serif;font-size:28px}
@@ -358,10 +346,7 @@ footer span{color:var(--gold)}
     classroom concepts to practical business challenges.
   </p>
 
-  <div class="slider-wrap">
-  <button class="slider-btn prev" id="projPrev" aria-label="Previous project">‹</button>
-  <button class="slider-btn next" id="projNext" aria-label="Next project">›</button>
-  <div class="project-grid" id="projectTrack">
+ <div class="project-grid">
 
     <!-- PROJECT 1 -->
     <article class="project-card reveal">
@@ -479,8 +464,7 @@ footer span{color:var(--gold)}
       </div>
     </article>
 
-  </div>
-     </div>
+  </div>    
 </div>
 </section>
 
@@ -816,24 +800,7 @@ document.querySelectorAll('.reveal').forEach(element=>observer.observe(element))
 
 // SKILL CHIP STAGGER
 document.querySelectorAll('.skill-box .chip').forEach((chip,i)=>chip.style.setProperty('--i',i%10));
-// PROJECT SLIDER
-const track=document.getElementById('projectTrack');
-const prevBtn=document.getElementById('projPrev');
-const nextBtn=document.getElementById('projNext');
 
-function slideBy(direction){
-  const card=track.querySelector('.project-card');
-  track.scrollBy({left:direction*(card.offsetWidth+22),behavior:'smooth'});
-}
-function updateSlider(){
-  prevBtn.disabled=track.scrollLeft<=5;
-  nextBtn.disabled=track.scrollLeft+track.clientWidth>=track.scrollWidth-5;
-}
-prevBtn.addEventListener('click',()=>slideBy(-1));
-nextBtn.addEventListener('click',()=>slideBy(1));
-track.addEventListener('scroll',updateSlider);
-window.addEventListener('resize',updateSlider);
-updateSlider();
 // BACK TO TOP
 const backToTop=document.getElementById('backToTop');
 window.addEventListener('scroll',()=>{
